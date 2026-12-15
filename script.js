@@ -140,6 +140,22 @@ const seminarios = [
     video: "",
     topicos: ["Rap", "Hip-hop", "Periferia"]
   }
+
+  {
+    id: "memorial-afetivo-parques",
+    temas: ["Social", "Cidade", "Meio ambiente"],
+    disciplina: "Cultura e Sociedade no Planalto Central",
+    data: "11 de dezembro de 2026",
+    titulo: "Itinerários Afetivos nos Parques do Distrito Federal",
+    resumo: "O trabalho convida a comunidade acadêmica e a população brasiliense a reconhecer e ocupar os parques ecológicos e urbanos como espaços públicos vitais de encontro, memória e saúde coletiva, sob o olhar da Psicologia articulada aos estudos de Cultura e Sociedade.",
+    detalhes: "O presente trabalho, intitulado Itinerários Afetivos nos Parques do Distrito Federal, convida a comunidade acadêmica e a população brasiliense a reconhecer e ocupar os parques ecológicos e urbanos como espaços públicos vitais de encontro, memória e saúde coletiva. Sob o olhar da Psicologia articulada aos estudos de Cultura e Sociedade, a apresentação analisa a integração dessas áreas verdes ao urbanismo do Plano Piloto e das Regiões Administrativas (cidades satélites), destacando sua função essencial como verdadeiros \"pulmões\" e zonas de recarga hídrica e absorção de águas em meio às \"selvas de pedra\". Ao dar visibilidade à polifonia de vozes que habitam e atravessam esses territórios — desde os frequentadores que buscam lazer, contemplação e práticas culturais até os trabalhadores da manutenção e os transeuntes cotidianos —, evidenciam-se os benefícios psicológicos e comunitários do pertencimento e do vínculo com o Cerrado, sem deixar de problematizar os obstáculos estruturais, como a desigualdade socioespacial de acesso, as barreiras de mobilidade urbana e as pressões da especulação imobiliária que desafiam o direito à cidade.",
+    apresentadores: ["Érika", "Yasmin"],
+    capa: "./img/parques/3.jpeg",
+    slides: "./slides/cartaz-parques.pdf",
+    fotos: ["./img/parques/2.jpeg", "./img/parques/3.jpeg", "./img/parques/4.jpeg", "./img/parques/5.jpeg"],
+    video: "",
+    topicos: ["Direito de ocupação das cidades", "Psicologia Ambiental", "Parques do Distrito Federal"]
+  },
 ];
 
 const gridEl = document.getElementById("seminars-grid");

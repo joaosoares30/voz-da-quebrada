@@ -47,7 +47,7 @@ const seminarios = [
       "Thiago Maciel Gaspar",
       "Wesliane Silva Vieira"
     ],
-    capa: "./img/umdf/5.jpeg",
+    capa: "./img/umdf/apres-2.jpeg",
     slides: "./slides/um-df-muitas-brasilias.pdf",
     fotos: ["./img/umdf/5.jpeg", "./img/umdf/apres-1.jpeg", "./img/umdf/apres-2.jpeg", "./img/umdf/apres-3.jpeg"],
     video: "",

@@ -48,7 +48,7 @@ const seminarios = [
       "Wesliane Silva Vieira"
     ],
     capa: "./img/umdf/apres-2.jpeg",
-    slides: "./slides/um-df-muitas-brasilias.pdf",
+    slides: "slides/UmDF.pdf",
     fotos: ["./img/umdf/5.jpeg", "./img/umdf/apres-1.jpeg", "./img/umdf/apres-2.jpeg", "./img/umdf/apres-3.jpeg"],
     video: "",
     topicos: ["Identidade territorial", "Pertencimento", "Diversidade cultural"]

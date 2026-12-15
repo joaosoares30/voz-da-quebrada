@@ -139,7 +139,7 @@ const seminarios = [
     fotos: ["./img/rap/1.jpeg", "./img/rap/2.jpeg"],
     video: "",
     topicos: ["Rap", "Hip-hop", "Periferia"]
-  }
+  },
 
   {
     id: "memorial-afetivo-parques",

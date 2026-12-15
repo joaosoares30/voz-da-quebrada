@@ -1,6 +1,7 @@
 const seminarios = [
   {
     id: "mulheres-que-fizeram-brasilia",
+    temas: ["Mulheres", "Social"],
     disciplina: "Cultura e Sociedade no Planalto Central",
     data: "8 de dezembro de 2026",
     titulo: "Mulheres que fizeram Brasília",
@@ -10,24 +11,20 @@ const seminarios = [
       "A apresentação resgatou a trajetória de mulheres fundamentais para a construção de Brasília, frequentemente apagadas da história oficial. O painel destacou figuras como Mercedes Parada (normalista goiana que atuou na topografia do Planalto Central em 1957), Neiva Chaves Zelaya (costureira, fotógrafa, agricultora e motorista de ônibus), Coracy Uchôa Pinheiro (primeira moradora do Catetinho e mediadora de demandas sociais), Sarah Kubitschek (formalizadora da Fundação das Pioneiras Sociais em 1956) e Anna Maria Niemeyer (responsável por projetos de ambientação em marcos como o STF e o Palácio da Alvorada), além das diversas trabalhadoras dos acampamentos — como lavadeiras, professoras, cozinheiras, parteiras, comerciantes e engenheiras.",
     apresentadores: ["Ester Maria", "Paula Andreia"],
     capa: "./img/MulheresBrasilia/1.jpeg",
-    fotos: [
-      "./img/MulheresBrasilia/1.jpeg",
-      "./img/MulheresBrasilia/2.jpeg",
-      "./img/MulheresBrasilia/3.jpeg",
-      "./img/MulheresBrasilia/4.jpeg"
-    ],
+    fotos: ["./img/MulheresBrasilia/1.jpeg", "./img/MulheresBrasilia/2.jpeg", "./img/MulheresBrasilia/3.jpeg", "./img/MulheresBrasilia/4.jpeg", "./img/MulheresBrasilia/apres-1.jpeg"],
     video: "",
     topicos: ["Mulheres", "Construção de Brasília", "Invisibilidade feminina"]
   },
   {
     id: "brasilia-tem-nome-e-sobrenome",
+    temas: ["Social", "Identidade"],
     disciplina: "Cultura e Sociedade no Planalto Central",
     data: "15 de dezembro de 2026",
     titulo: "Brasília tem nome e sobrenome",
     resumo:
       "A apresentação explora a ideia de que a afinidade com o território nasce das relações sociais entre as pessoas que o habitam.",
     detalhes:
-      "Cartaz com colagem de imagens que explora como a afinidade com o território de Brasília é construída a partir dos vínculos e das relações sociais entre as pessoas que vivem na cidade.",
+      "A apresentação investigou o que faz uma pessoa se sentir pertencente à cidade onde vive, tomando Brasília como ponto de partida: uma capital planejada, habitada desde a origem por gente vinda de outros lugares. O painel defendeu que o sentimento de pertencimento não nasce do espaço físico, mas das relações entre as pessoas. São os encontros, os vínculos e as memórias compartilhadas que dão significado aos lugares e às situações vividas, e é por isso que o mesmo espaço pode ser indiferente para uns e fundamental para outros. A reflexão partiu de integrantes do grupo e mostrou como as trajetórias individuais, ao se cruzarem, constituem a cultura, a identidade e a sociedade do Planalto Central hoje.",
     apresentadores: ["Artur Marçal"],
     capa: "",
     fotos: [],
@@ -36,6 +33,7 @@ const seminarios = [
   },
   {
     id: "um-df-muitas-brasilias",
+    temas: ["Social", "Identidade", "Cultura", "Cidade"],
     disciplina: "Cultura e Sociedade no Planalto Central",
     data: "8 de dezembro de 2026",
     titulo: "Um DF, muitas Brasílias — Diferentes olhares, vivências e identidades no território do Distrito Federal",
@@ -51,12 +49,13 @@ const seminarios = [
     ],
     capa: "./img/umdf/5.jpeg",
     slides: "./slides/um-df-muitas-brasilias.pdf",
-    fotos: ["./img/umdf/5.jpeg"],
+    fotos: ["./img/umdf/5.jpeg", "./img/umdf/apres-1.jpeg", "./img/umdf/apres-2.jpeg", "./img/umdf/apres-3.jpeg"],
     video: "",
     topicos: ["Identidade territorial", "Pertencimento", "Diversidade cultural"]
   },
   {
     id: "entre-concreto-e-raizes",
+    temas: ["Social", "Cidade"],
     disciplina: "Cultura e Sociedade no Planalto Central",
     data: "8 de dezembro de 2026",
     titulo: "Entre concreto e raízes",
@@ -65,36 +64,81 @@ const seminarios = [
     detalhes:
       "Apresentação baseada em conceitos filosóficos e em vivências do cotidiano visíveis na sociedade, relacionando a arquitetura ao poder disciplinar e à indução de comportamento (o concreto), em contrapartida aos conceitos ontológicos ligados à permanência da essência do ser (as raízes).",
     apresentadores: ["Íkaro", "Vitor", "Elivan"],
-    capa: "",
-    fotos: [],
+    capa: "./img/concreto/apres-1.jpeg",
+    fotos: ["./img/concreto/apres-1.jpeg", "./img/concreto/apres-2.jpeg", "./img/concreto/apres-3.jpeg", "./img/concreto/apres-4.jpeg"],
     video: "",
     topicos: ["Poder disciplinar", "Ontologia", "Arquitetura"]
   },
   {
     id: "psicologia-do-pertencimento-e-da-identidade",
+    temas: ["Social", "Identidade", "Cultura"],
     disciplina: "Cultura e Sociedade no Planalto Central",
     data: "1 de dezembro de 2026",
     titulo: "A Psicologia do Pertencimento e da Identidade em uma Cidade Planejada",
     resumo: "Explicamos como a linguagem tem um papel muito grande no pertencer das pessoas dentro de Brasília. Ligando conceitos de Luckmann e Berger embasamos a ideia de que nomear faz as coisas existirem em si, através da construção social da realidade. Assim exploramos como a linguagem de Brasília também dá espaço para a comunidade ter uma identidade atrelada ao seu local e se sentir pertencente a ele. Por fim, questionamos quem tem o papel real de nomear e filtrar a linguagem da população.",
     detalhes: "O grupo usou suas vivências pessoais para investigar a linguagem em Brasília, compreendendo as formas da comunidade se expressar a partir do olhar dos membros tanto do próprio DF quanto oriundos de outros estados.",
     apresentadores: ["Larissa", "Sofia", "Luísa dos Santos", "Arthur Dias"],
-    capa: "",
-    fotos: [],
+    capa: "./img/linguagem/1.jpeg",
+    fotos: ["./img/linguagem/1.jpeg", "./img/linguagem/2.jpeg"],
     video: "",
     topicos: ["Linguagem", "Pertencimento", "Comunidade"]
   },
   {
     id: "brasilia-povos-indigenas",
+    temas: ["Social", "Povos indígenas", "Cidade"],
     disciplina: "Cultura e Sociedade no Planalto Central",
     data: "1 de dezembro de 2026",
     titulo: "Brasília, Povos Indígenas e a Construção da Capital",
     resumo: "A apresentação aborda a presença dos povos indígenas no Planalto Central antes da construção de Brasília, destacando sua relação com o Cerrado e o território. Apresenta os impactos da colonização, como a perda de terras, a violência e o deslocamento dessas comunidades. Também destaca a participação dos indígenas Fulni-ô Tapuya na construção da capital, a formação do Santuário dos Pajés e a luta pela preservação, demarcação e reconhecimento de seu território, evidenciando a resistência indígena diante da expansão urbana e da especulação imobiliária.",
     detalhes: "Apresentação acadêmica realizada em 1º de dezembro de 2026, para a disciplina Cultura e Sociedade do Planalto Central, desenvolvida por Beatriz, Catarina, Ingrid, Maria Izabela e Rudá. O trabalho aborda a história e a presença dos povos indígenas na região do Planalto Central e sua participação na construção de Brasília.",
     apresentadores: ["Maria Izabela", "Rudá Ribeiro", "Beatriz Alves", "Ingrid Hanna", "Catarina Brito"],
-    capa: "",
-    fotos: [],
+    capa: "./img/indigenas/1.jpeg",
+    fotos: ["./img/indigenas/1.jpeg", "./img/indigenas/2.jpeg", "./img/indigenas/3.jpeg"],
     video: "",
     topicos: ["Povos indígenas", "Brasília", "Resistência indígena"]
+  },
+  {
+    id: "memorial-afetivo-parques",
+    temas: ["Social", "Cidade", "Meio ambiente"],
+    disciplina: "Cultura e Sociedade no Planalto Central",
+    data: "8 de dezembro de 2026",
+    titulo: "Memorial afetivo — Parques Ecológicos de Brasília",
+    resumo: "Os parques ecológicos de Brasília e sua relação com a interação social no DF, como patrimônio ambiental, cultural e social.",
+    detalhes: "O trabalho pergunta de que maneira os itinerários afetivos, as práticas cotidianas de convívio e as memórias de frequentadores e trabalhadores dos parques ecológicos e urbanos revelam sentidos de pertencimento, disputas pelo direito à cidade e contradições entre o planejamento urbano oficial e a experiência vivida no território.",
+    apresentadores: ["Érika", "Yasmin"],
+    capa: "./img/parques/1.jpeg",
+    slides: "./slides/parques-ecologicos.pdf",
+    fotos: ["./img/parques/1.jpeg", "./img/parques/2.jpeg"],
+    video: "",
+    topicos: ["Parques ecológicos", "Pertencimento", "Direito à cidade"]
+  },
+  {
+    id: "rock-brasiliense-legiao-urbana",
+    temas: ["Música", "Cultura", "Identidade"],
+    disciplina: "Cultura e Sociedade no Planalto Central",
+    data: "1 de dezembro de 2026",
+    titulo: "Rock Brasiliense e Legião Urbana: juventude, identidade e cultura no Planalto Central",
+    resumo: "A apresentação aborda o surgimento e o desenvolvimento do rock brasiliense, com foco na trajetória da banda Legião Urbana e sua relação com o contexto sociocultural de Brasília. Discute como a juventude formada na capital, marcada pelas contradições entre o projeto modernista da cidade e a realidade vivida por seus habitantes, encontrou no rock uma forma de expressão e contestação. A partir das letras da Legião Urbana, são explorados aspectos como identidade na adolescência, pertencimento, desenraizamento, desigualdade social e música como forma de elaboração coletiva de experiências e sentimentos.",
+    detalhes: "A apresentação aborda o surgimento e o desenvolvimento do rock brasiliense, com foco na trajetória da banda Legião Urbana e sua relação com o contexto sociocultural de Brasília. Discute como a juventude formada na capital, marcada pelas contradições entre o projeto modernista da cidade e a realidade vivida por seus habitantes, encontrou no rock uma forma de expressão e contestação. A partir das letras da Legião Urbana, são explorados aspectos como identidade na adolescência, pertencimento, desenraizamento, desigualdade social e música como forma de elaboração coletiva de experiências e sentimentos.",
+    apresentadores: ["Ana Luiza de Albuquerque", "Bruna Sarres", "Luana Miranda", "Vitória"],
+    capa: "./img/rock/1.jpeg",
+    fotos: ["./img/rock/1.jpeg", "./img/rock/2.jpeg", "./img/rock/3.jpeg", "./img/rock/4.jpeg", "./img/rock/5.jpeg", "./img/rock/6.jpeg"],
+    video: "",
+    topicos: ["Rock brasiliense", "Legião Urbana", "Identidade juvenil"]
+  },
+  {
+    id: "rap-e-hip-hop-no-df",
+    temas: ["Música", "Cultura", "Social"],
+    disciplina: "Cultura e Sociedade no Planalto Central",
+    data: "Data a confirmar",
+    titulo: "Rap e Hip-Hop no DF",
+    resumo: "Cartaz e apresentação sobre o rap e o hip-hop no Distrito Federal, com referências como GOG, DJ Jamaika e o grupo Atitude Feminina.",
+    detalhes: "Cartaz e apresentação sobre o rap e o hip-hop no Distrito Federal, com referências como GOG, DJ Jamaika e o grupo Atitude Feminina.",
+    apresentadores: ["Nomes a confirmar"],
+    capa: "./img/rap/1.jpeg",
+    fotos: ["./img/rap/1.jpeg", "./img/rap/2.jpeg"],
+    video: "",
+    topicos: ["Rap", "Hip-hop", "Periferia"]
   }
 ];
 
@@ -126,7 +170,7 @@ modalSlides.rel = "noopener";
 modalSlides.textContent = "Ver slides (PDF)";
 modalVideo.before(modalSlides);
 
-let disciplinaAtiva = "Todas";
+let temaAtivo = "Todos";
 
 function normalizeText(value) {
   return value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
@@ -142,16 +186,16 @@ function createPlaceholder(titulo) {
 }
 
 function renderFilters() {
-  const disciplinas = ["Todas", ...new Set(seminarios.map((s) => s.disciplina))];
+  const temas = ["Todos", ...new Set(seminarios.flatMap((s) => s.temas))];
   filtersEl.innerHTML = "";
-  disciplinas.forEach((nome) => {
+  temas.forEach((nome) => {
     const btn = document.createElement("button");
     btn.type = "button";
     btn.className = "chip";
     btn.textContent = nome;
-    btn.setAttribute("aria-pressed", String(nome === disciplinaAtiva));
+    btn.setAttribute("aria-pressed", String(nome === temaAtivo));
     btn.addEventListener("click", () => {
-      disciplinaAtiva = nome;
+      temaAtivo = nome;
       renderFilters();
       aplicarFiltros();
     });
@@ -225,11 +269,11 @@ function renderSeminarios(lista) {
 function aplicarFiltros() {
   const termo = normalizeText(searchInput.value.trim());
   const filtrados = seminarios.filter((item) => {
-    const okDisciplina = disciplinaAtiva === "Todas" || item.disciplina === disciplinaAtiva;
-    if (!okDisciplina) return false;
+    const okTema = temaAtivo === "Todos" || item.temas.includes(temaAtivo);
+    if (!okTema) return false;
     if (!termo) return true;
     const alvo = normalizeText(
-      [item.titulo, item.disciplina, item.resumo, ...item.apresentadores, ...item.topicos].join(" ")
+      [item.titulo, item.disciplina, item.resumo, ...item.apresentadores, ...item.topicos, ...item.temas].join(" ")
     );
     return alvo.includes(termo);
   });
@@ -302,7 +346,7 @@ searchInput.addEventListener("input", aplicarFiltros);
 logoReset.addEventListener("click", (event) => {
   event.preventDefault();
   searchInput.value = "";
-  disciplinaAtiva = "Todas";
+  temaAtivo = "Todos";
   renderFilters();
   aplicarFiltros();
   window.scrollTo({ top: 0, behavior: "smooth" });

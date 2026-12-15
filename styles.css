@@ -196,8 +196,17 @@ body {
 
 .empty-state { margin-top: 2rem; text-align: center; color: var(--muted-foreground); padding-block: 2rem; font-family: var(--font-marker); font-size: 1.3rem; }
 
-.site-footer { padding-block: 2rem; font-size: .85rem; color: var(--muted-foreground); }
-.site-footer p { font-family: var(--font-marker); font-size: 1rem; }
+.site-footer { background: var(--foreground); color: var(--background); border-top: 6px solid var(--primary); padding-block: 3rem 2rem; }
+.footer-title { font-family: var(--font-display); font-size: 2.5rem; text-transform: uppercase; line-height: 1; }
+.footer-title em { font-style: normal; display: inline-block; background: var(--primary); color: var(--foreground); padding: 0 .3rem; transform: rotate(-2deg); }
+.creators { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 2rem; margin-top: 2rem; }
+.creator { background: var(--background); color: var(--foreground); border: 3px solid var(--foreground); box-shadow: 6px 6px 0 var(--primary); padding: 1.25rem; transform: rotate(-.8deg); }
+.creator:nth-child(even) { transform: rotate(.8deg); box-shadow: 6px 6px 0 var(--alert); }
+.creator-name { font-family: var(--font-marker); font-size: 1.5rem; }
+.creator-links { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .9rem; }
+.creator-links a { font-size: .75rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; color: var(--foreground); border: 2px solid var(--foreground); padding: .35rem .7rem; }
+.creator-links a:hover { background: var(--foreground); color: var(--primary); }
+.footer-note { font-family: var(--font-marker); margin-top: 2.5rem; padding-top: 1.25rem; border-top: 2px dashed var(--muted-foreground); color: var(--muted); }
 
 /* Modal */
 .modal-backdrop { position: fixed; inset: 0; background: rgba(10,10,10,.75); display: flex; align-items: center; justify-content: center; padding: 1.5rem; z-index: 50; }
